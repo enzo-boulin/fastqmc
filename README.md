@@ -1,3 +1,6 @@
+<img width="1800" height="1200" alt="seconds-vs-points-illustrative" src="https://github.com/user-attachments/assets/5ee64d97-02e2-451c-9eb0-d8929dd54d26" />
+
+
 # fastqmc
 
 An independent Python library for quasi-Monte Carlo sequences, with a Rust core.
